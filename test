@@ -1,0 +1,9 @@
+{
+  "action": "opened",
+  "pull_request": {
+    "title": "Fix bug in incident workflow",
+    "body": "This PR fixes a bug...",
+    "user": { "login": "john-doe" },
+    "html_url": "https://github.com/org/repo/pull/123"
+  },
+  "repository": { "name": "repo", "full_name": "org/repo" }
